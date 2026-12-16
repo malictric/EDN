@@ -8,7 +8,9 @@
 
 ## Tentang Project
 
-Dokumentasi materi dan pembelajaran elektronika dari nol dalam bentuk file dan video (Bagian 2)
+
+Catatan materi dasar kelistrikan dan elektronika untuk pemula. Bagian ini membahas asal muasal fenomena listrik mulai dari struktur atom (proton, neutron, elektron), elektron bebas pada konduktor seperti tembaga, hingga konsep arus listrik sebagai pengantar sebelum masuk ke materi tegangan.
+
 
 ## Informasi Project
 
@@ -36,4 +38,6 @@ Dokumentasi materi dan pembelajaran elektronika dari nol dalam bentuk file dan v
 
 ## Tujuan
 
-Mendokumentasikan proses belajar elektronika dari nol
+- Menjelaskan konsep dasar listrik dan arus listrik dengan bahasa yang lugas dan mudah dicerna.
+- Menjadi pijakan awal yang runtut sebelum mempelajari konsep tegangan dan komponen elektronika lanjutan.
+- Mendokumentasikan materi pembelajaran dasar elektronika agar mudah diakses dan dikembangkan.
