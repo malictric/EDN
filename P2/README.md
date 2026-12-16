@@ -13,7 +13,7 @@ Dokumentasi materi dan pembelajaran elektronika dari nol dalam bentuk file dan v
 ## Informasi Project
 
 - **Tanggal:** 27 November 2026
-- **Judul:** 
+- **Judul:** Listrik itu apa ?
 - **Video:** Elektronika Dari Nol - Part 2 #shorts  #elektronika
 
 ## Isi Dokumentasi
