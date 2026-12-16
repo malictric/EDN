@@ -13,7 +13,7 @@ Catatan materi dasar elektronika yang mengulas cara kerja aliran listrik pada ra
 ## Informasi Project
 
 - **Tanggal:** 1 Desember 2026
-- **Judul:** - Memperkenalkan fungsi tegangan, arus, dan resistansi secara jelas dan saling berkaitan.
+- **Judul:** Bayangkan sebuah batterai dan lampu
 - **Video:** Elektronika Dari Nol - Part 5 #shorts  #elektronika
 
 ## Isi Dokumentasi
@@ -36,4 +36,4 @@ Catatan materi dasar elektronika yang mengulas cara kerja aliran listrik pada ra
 
 ## Tujuan
 
-- Menjelaskan peran rangkaian tertutup dalam mengalirkan arus listrik pada rangkaian sederhana baterai dan lampu.
+- Menjelaskan peran rangkaian tertutup dalam mengalirkan arus listrik pada rangkaian sederhana baterai dan lampu.- Memperkenalkan fungsi tegangan, arus, dan resistansi secara jelas dan saling berkaitan.- Menyiapkan jembatan pemahaman menuju Hukum Ohm sebagai dasar analisis rangkaian elektronika.
