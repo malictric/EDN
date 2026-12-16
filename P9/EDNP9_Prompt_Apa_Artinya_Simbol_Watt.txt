@@ -1,0 +1,16 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. tentang
+
+
+Pernah melihat tulisan 5 Watt atau 15 Watt pada lampu? Apa sebenarnya arti angka tersebut?
+
+Angka itu menunjukkan daya listrik! Daya adalah seberapa cepat energi listrik digunakan. Satuannya Watt, dengan simbol P.
+
+Untuk menghitungnya, gunakan rumus: daya sama dengan tegangan dikali arus.
+
+P = V × I
+
+Misalnya, tegangan 10 Volt dan arus 2 Ampere.
+
+Kalikan 10 dengan 2, hasilnya 20 Watt!
+
+Jadi, daya listrik perangkat tersebut adalah 20 Watt.
