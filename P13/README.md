@@ -41,6 +41,6 @@ Catatan materi dasar elektronika yang membahas fungsi **kabel penghantar** dalam
 
 ## Tujuan
 
-- Menjelaskan peran kabel penghantar sebagai jalur arus sekaligus pelindung dalam rangkaian dasar.- Membedakan fungsi konduktor penghantar arus dan isolator pelindung pada struktur kabel.- Menanamkan kesadaran keamanan dasar rangkaian sejak awal sebelum melangkah ke komponen dan perakitan berikutnya. - Menjelaskan peran kabel penghantar sebagai jalur arus sekaligus pelindung dalam rangkaian dasar.
+- Menjelaskan peran kabel penghantar sebagai jalur arus sekaligus pelindung dalam rangkaian dasar.
 - Membedakan fungsi konduktor penghantar arus dan isolator pelindung pada struktur kabel.
 - Menanamkan kesadaran keamanan dasar rangkaian sejak awal sebelum melangkah ke komponen dan perakitan berikutnya.
