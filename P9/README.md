@@ -13,7 +13,7 @@ Catatan materi dasar elektronika yang menjelaskan arti nilai **Watt** pada peran
 ## Informasi Project
 
 - **Tanggal:** 6 Desember 2026
-- **Judul:** - Memperkenalkan rumus `P = V × I` beserta contoh hitung agar pemula mampu menghitung daya listrik dasar.
+- **Judul:** Apa arti simbol Watt ?
 - **Video:** Elektronika Dari Nol - Part 9 #shorts  #elektronika
 
 ## Isi Dokumentasi
