@@ -1,0 +1,15 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. tentang
+
+"Tahukah kamu? Dari tegangan dan hambatan, kita bisa mengetahui arus sekaligus daya listrik!"
+
+"Ingat! Hukum Ohm: V sama dengan I dikali R. Sedangkan daya: P sama dengan V dikali I.
+
+Contohnya, tegangan 10 Volt dan hambatan 5 Ohm.
+
+Arusnya adalah 10 dibagi 5, hasilnya 2 Ampere!
+
+Sekarang hitung dayanya: 10 dikali 2, hasilnya 20 Watt!
+
+"Ingat juga, hambatan bisa dihitung dengan V dibagi I. 
+
+Selamat, sekarang kamu sudah bisa menggabungkan Hukum Ohm dan daya listrik!"
