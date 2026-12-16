@@ -44,6 +44,6 @@ Catatan materi dasar elektronika yang menggabungkan penerapan **Hukum Ohm** (`V 
 
 ## Tujuan
 
-- Menunjukkan cara menghitung arus dan daya listrik secara berurutan dari data tegangan dan hambatan melalui contoh konkret. - Menunjukkan cara menghitung arus dan daya listrik secara berurutan dari data tegangan dan hambatan melalui contoh konkret.
+- Menunjukkan cara menghitung arus dan daya listrik secara berurutan dari data tegangan dan hambatan melalui contoh konkret.
 - Memperkuat pemahaman keterkaitan antara Hukum Ohm dan perhitungan daya listrik dasar.
 - Menutup penguasaan perhitungan besaran dasar sebelum masuk ke materi komponen dan rangkaian berikutnya.si besaran listrik sebelum melangkah ke komponen dan analisis rangkaian berikutnya.
