@@ -40,6 +40,6 @@ Catatan materi dasar elektronika yang memperkenalkan **baterai** sebagai sumber 
 
 ## Tujuan
 
-- Menjelaskan peran baterai sebagai sumber energi dan perbedaan potensial listrik dalam rangkaian tertutup.- Memperkenalkan nilai tegangan umum pada baterai sehari-hari sebagai contoh sumber tegangan praktis.- Meluruskan perbedaan arah arus konvensional dan aliran elektron sejak awal agar tidak membingungkan saat membaca rangkaian. - Menjelaskan peran baterai sebagai sumber energi dan perbedaan potensial listrik dalam rangkaian tertutup.
+- Menjelaskan peran baterai sebagai sumber energi dan perbedaan potensial listrik dalam rangkaian tertutup.
 - Memperkenalkan nilai tegangan umum pada baterai sehari-hari sebagai contoh sumber tegangan praktis.
 - Meluruskan perbedaan arah arus konvensional dan aliran elektron sejak awal agar tidak membingungkan saat membaca rangkaian.
