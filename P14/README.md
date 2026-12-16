@@ -42,6 +42,6 @@ Catatan materi dasar elektronika yang menjelaskan peran beban dalam mengubah ene
 
 ## Tujuan
 
-- Menjelaskan cara kerja beban dan LED dalam mengubah energi listrik menjadi cahaya beserta panas sampingan.- Memperkenalkan polaritas kaki LED (anoda dan katoda) serta pentingnya resistor pembatas arus untuk mencegah kerusakan komponen.- Menunjukkan penerapan rangkaian tertutup secara nyata pada rangkaian LED dasar sebelum melangkah ke komponen dan eksperimen berikutnya. - Menjelaskan cara kerja beban dan LED dalam mengubah energi listrik menjadi cahaya beserta panas sampingan.
+- Menjelaskan cara kerja beban dan LED dalam mengubah energi listrik menjadi cahaya beserta panas sampingan.
 - Memperkenalkan polaritas kaki LED (anoda dan katoda) serta pentingnya resistor pembatas arus untuk mencegah kerusakan komponen.
 - Menunjukkan penerapan rangkaian tertutup secara nyata pada rangkaian LED dasar sebelum melangkah ke komponen dan eksperimen berikutnya.
