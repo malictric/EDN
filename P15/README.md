@@ -8,7 +8,7 @@
 
 ## Tentang Project
 
-Catatan materi dasar elektronika yang memperkenalkan **resistor** sebagai komponen penghambat dan pembatas arus listrik untuk melindungi komponen seperti LED, fungsi **kode gelang warna** pada badan resistor untuk membaca nilai hambatannya, serta prinsip dasar bahwa hambatan yang lebih besar menghasilkan arus yang lebih kecil pada tegangan tetap. Catatan materi dasar elektronika yang memperkenalkan **resistor** sebagai komponen penghambat dan pembatas arus listrik untuk melindungi komponen seperti LED, fungsi **kode gelang warna** pada badan resistor untuk membaca nilai hambatannya, serta prinsip dasar bahwa hambatan yang lebih besar menghasilkan arus yang lebih kecil pada tegangan tetap.
+Catatan materi dasar elektronika yang memperkenalkan **resistor** sebagai komponen penghambat dan pembatas arus listrik untuk melindungi komponen seperti LED, fungsi **kode gelang warna** pada badan resistor untuk membaca nilai hambatannya, serta prinsip dasar bahwa hambatan yang lebih besar menghasilkan arus yang lebih kecil pada tegangan tetap.
 
 ## Informasi Project
 
@@ -44,6 +44,6 @@ Catatan materi dasar elektronika yang memperkenalkan **resistor** sebagai kompon
 
 ## Tujuan
 
-- Menjelaskan peran resistor dalam membatasi aliran arus listrik agar komponen seperti LED tidak rusak akibat arus berlebih.- Memperkenalkan fungsi gelang warna pada resistor sebagai kode pembacaan nilai hambatan.- Memperkuat pemahaman hubungan berbanding terbalik antara besar hambatan dan arus listrik pada tegangan tetap. - Menjelaskan peran resistor dalam membatasi aliran arus listrik agar komponen seperti LED tidak rusak akibat arus berlebih.
+- Menjelaskan peran resistor dalam membatasi aliran arus listrik agar komponen seperti LED tidak rusak akibat arus berlebih.
 - Memperkenalkan fungsi gelang warna pada resistor sebagai kode pembacaan nilai hambatan.
 - Memperkuat pemahaman hubungan berbanding terbalik antara besar hambatan dan arus listrik pada tegangan tetap.
