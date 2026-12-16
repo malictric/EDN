@@ -35,4 +35,6 @@ Catatan materi dasar elektronika yang membahas makna fisik di balik satuan **Vol
 
 ## Tujuan
 
-- Menjelaskan arti tegangan dalam satuan Volt secara tepat dan meluruskan kesalahpahaman antara tegangan, jumlah elektron, dan arus.- Memperkenalkan pentingnya jalur lengkap atau rangkaian tertutup agar arus listrik dapat mengalir.- Menyiapkan fondasi konseptual yang kuat sebelum melangkah ke pembuatan rangkaian listrik pertama.
+- Menjelaskan arti tegangan dalam satuan Volt secara tepat dan meluruskan kesalahpahaman antara tegangan, jumlah elektron, dan arus.
+- Memperkenalkan pentingnya jalur lengkap atau rangkaian tertutup agar arus listrik dapat mengalir.
+- Menyiapkan fondasi konseptual yang kuat sebelum melangkah ke pembuatan rangkaian listrik pertama.
