@@ -8,7 +8,8 @@
 
 ## Tentang Project
 
-Dokumentasi materi dan pembelajaran elektronika dari nol dalam bentuk file dan video (Bagian 1)
+Pembelajaran elektronika dari nol berbasis simulasi laptop—tanpa perlu komponen fisik terlebih dahulu. Materi disusun bertahap mulai dari pemahaman dasar elektron, tegangan, arus, dan resistor, berlanjut ke pembacaan rangkaian, simulasi komponen dasar (LED, dioda, transistor), hingga mikrokontroler, sensor, dan perancangan PCB.
+
 
 ## Informasi Project
 
@@ -36,4 +37,6 @@ Dokumentasi materi dan pembelajaran elektronika dari nol dalam bentuk file dan v
 
 ## Tujuan
 
-Mendokumentasikan proses belajar elektronika dari nol
+- Memfasilitasi pemula belajar elektronika dari nol hanya bermodalkan laptop melalui simulasi rangkaian.
+- Mengutamakan pemahaman cara kerja listrik dan rangkaian secara nyata dibandingkan sekadar menghafal teori.
+- Menyediakan alur belajar yang terstruktur dari konsep dasar atom dan arus hingga tingkat mikrokontroler dan desain PCB.
