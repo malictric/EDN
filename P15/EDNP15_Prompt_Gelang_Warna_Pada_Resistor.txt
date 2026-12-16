@@ -1,0 +1,17 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. kombinasikan narasi + musik latar lembut + sound effect seperlunya dan secukupnya pada moment atau titik tertentu.
+Hindari memberikan efek suara pada setiap pergantian gambar atau setiap kalimat. Justru berikan sedikit ruang hening ketika ada informasi penting agar penonton bisa mencerna materi.
+Ingat prinsipnya:
+Sound effect bukan untuk membuat video semakin ramai, tetapi untuk membuat informasi semakin mudah dipahami dan diingat. 
+buat agar tidak mengganggu fokus ke materi dan hanya sebagai pendukung agar lebih bisa membantu.
+tampilkan gambar komponen resistor asli dunia nyata yang tepat serta gambar gelang warna warni resistor yang terlihat jelas, ambil gambar dari internet.
+tentang
+
+"Pernah bertanya, kenapa LED bisa rusak jika dialiri arus berlebihan? Di sinilah resistor berperan!"
+
+"Resistor adalah komponen elektronika yang berfungsi menghambat atau membatasi arus listrik agar tidak berlebihan, sehingga membantu melindungi LED."
+
+"Setiap resistor memiliki gelang warna pada badannya. Bukan sekadar hiasan! Warna-warna ini merupakan kode untuk mengetahui nilai hambatannya."
+
+"Semakin besar hambatan, semakin kecil arusnya jika tegangannya tetap. Inilah salah satu kunci dasar memahami elektronika!"
+
+tunngu aku kirim file audio
