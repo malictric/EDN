@@ -1,0 +1,18 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. kombinasikan narasi + musik latar lembut + sound effect seperlunya dan secukupnya pada moment atau titik tertentu.
+Hindari memberikan efek suara pada setiap pergantian gambar atau setiap kalimat. Justru berikan sedikit ruang hening ketika ada informasi penting agar penonton bisa mencerna materi.
+Ingat prinsipnya:
+Sound effect bukan untuk membuat video semakin ramai, tetapi untuk membuat informasi semakin mudah dipahami dan diingat. 
+buat agar tidak mengganggu fokus ke materi dan hanya sebagai pendukung agar lebih bisa membantu.
+tentang
+
+"Baterai punya energi listrik, kabel punya jalur penghantar. Tapi, bagaimana listrik bisa berubah menjadi cahaya?"
+
+"Di sinilah lampu berperan sebagai beban, yaitu komponen yang menggunakan energi listrik dan mengubahnya menjadi cahaya serta panas.
+
+Salah satu jenisnya adalah LED, singkatan dari *Light Emitting Diode*.
+
+LED memiliki dua kaki: anoda positif dan katoda negatif."
+
+"Tapi hati-hati! LED membutuhkan resistor pembatas arus agar tidak rusak."
+
+"Jika semua komponen terhubung dengan benar membentuk rangkaian tertutup, arus mengalir dan LED pun menyala!"
