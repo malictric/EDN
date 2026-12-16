@@ -1,0 +1,15 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), tampilkan karakter yang berbicara dibeberapa titik dalam video, tapi jangan terus menerus, fokus 1 design karakter dan tidak berubah ubah (laki-laki, profesi engginering elektronika) dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. tentang
+
+Bisa nggak belajar elektronika dari nol, cuma bermodalkan satu laptop?
+
+Bisa.
+
+Bahkan tanpa pernah menyentuh komponen sekalipun.
+
+Kita mulai dari memahami elektron, tegangan, arus, dan resistor, pelan-pelan, tanpa sekadar menghafal.
+
+Dengan simulasi di laptop, kita belajar membaca rangkaian, mencoba LED, memahami dioda dan transistor, lalu naik ke mikrokontroler, sensor, hingga membuat PCB sendiri.
+
+Tujuannya bukan sekadar tahu teori, tapi benar-benar memahami bagaimana listrik bekerja.
+
+Jadi, kalau kamu pemula, mari mulai perjalanan elektronika kita, dari nol.
