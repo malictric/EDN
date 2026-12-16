@@ -43,6 +43,6 @@ Catatan materi dasar elektronika yang menjelaskan perbedaan **rangkaian tertutup
 
 ## Tujuan
 
-- Menjelaskan pengaruh jalur tersambung (rangkaian tertutup) dan jalur terputus (rangkaian terbuka) terhadap aliran arus dan nyala lampu.- Meluruskan peran sakelar sebagai pengendali jalur arus (ON menyambung, OFF memutus), bukan penghasil atau sumber energi listrik.- Membangun pemahaman dasar kontrol rangkaian sebelum melangkah ke komponen aktif dan perancangan sirkuit berikutnya. - Menjelaskan pengaruh jalur tersambung (rangkaian tertutup) dan jalur terputus (rangkaian terbuka) terhadap aliran arus dan nyala lampu.
+- Menjelaskan pengaruh jalur tersambung (rangkaian tertutup) dan jalur terputus (rangkaian terbuka) terhadap aliran arus dan nyala lampu.
 - Meluruskan peran sakelar sebagai pengendali jalur arus (ON menyambung, OFF memutus), bukan penghasil atau sumber energi listrik.
 - Membangun pemahaman dasar kontrol rangkaian sebelum melangkah ke komponen aktif dan perancangan sirkuit berikutnya.
