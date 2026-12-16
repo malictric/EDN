@@ -1,0 +1,13 @@
+Pernah melihat tulisan 5 Watt atau 15 Watt pada lampu? Apa sebenarnya arti angka tersebut?
+
+Angka itu menunjukkan daya listrik! Daya adalah seberapa cepat energi listrik digunakan. Satuannya Watt, dengan simbol P.
+
+Untuk menghitungnya, gunakan rumus: daya sama dengan tegangan dikali arus.
+
+P = V × I
+
+Misalnya, tegangan 10 Volt dan arus 2 Ampere.
+
+Kalikan 10 dengan 2, hasilnya 20 Watt!
+
+Jadi, daya listrik perangkat tersebut adalah 20 Watt.

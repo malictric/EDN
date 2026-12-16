@@ -1,0 +1,24 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. tentang
+
+
+Apa hubungan tegangan, arus, dan resistansi?
+
+Tiga besaran ini ternyata punya hubungan yang sangat penting dalam elektronika.
+
+Hubungan tersebut dikenal sebagai **Hukum Ohm**, yang dinamai dari fisikawan Jerman, **Georg Simon Ohm**.
+
+Hukum Ohm dapat ditulis dalam tiga bentuk:
+
+**V = I × R**  
+**I = V ÷ R**  
+**R = V ÷ I**
+
+Artinya, kita bisa menghitung tegangan, arus, atau resistansi jika dua besaran lainnya diketahui.
+
+Contohnya, **10 volt ÷ 10 ohm = 1 ampere**.
+
+Inilah dasar perhitungan elektronika yang sangat diperlukan.
+
+===============================================================================
+
+tampilkan foto georg simon ohm kedalam video saat namanya disebut di video

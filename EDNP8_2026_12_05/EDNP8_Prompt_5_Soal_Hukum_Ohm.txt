@@ -1,0 +1,16 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. tentang
+
+
+"Bisakah kamu menyelesaikan lima soal Hukum Ohm ini? Yuk, kita lihat bagaimana cara menghitungnya!"
+
+"Pertama, 10 volt dibagi 10 ohm, hasilnya 1 ampere.
+
+Jika resistansinya naik menjadi 20 ohm, arus turun menjadi 0,5 ampere.
+
+Tapi jika resistansinya hanya 5 ohm, arus meningkat menjadi 2 ampere!
+
+Menarik, kan? Semakin besar resistansi, semakin kecil arus jika tegangannya tetap."
+
+"Sekarang, 100 volt dibagi 100 ohm. Hasilnya? Tetap 1 ampere!"
+
+"Empat perhitungan, semuanya berhasil! Sekarang, cobalah dengan angka lain!"
