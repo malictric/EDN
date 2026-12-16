@@ -37,6 +37,6 @@ Catatan latihan dasar elektronika yang berisi contoh penerapan dan perhitungan *
 
 ## Tujuan
 
-- Melatih pemahaman praktis penggunaan rumus Hukum Ohm melalui serangkaian contoh perhitungan bertahap.- Menunjukkan secara konkret hubungan berbanding terbalik antara resistansi dan arus ketika tegangan dijaga tetap.- Membantu pemula memahami pola perhitungan besaran listrik sebelum menganalisis rangkaian yang lebih kompleks. - Melatih pemahaman praktis penggunaan rumus Hukum Ohm melalui serangkaian contoh perhitungan bertahap.
+- Melatih pemahaman praktis penggunaan rumus Hukum Ohm melalui serangkaian contoh perhitungan bertahap.
 - Menunjukkan secara konkret hubungan berbanding terbalik antara resistansi dan arus ketika tegangan dijaga tetap.
 - Membantu pemula memahami pola perhitungan besaran listrik sebelum menganalisis rangkaian yang lebih kompleks.
