@@ -13,7 +13,7 @@ Catatan materi dasar elektronika yang menggabungkan penerapan **Hukum Ohm** (`V 
 ## Informasi Project
 
 - **Tanggal:** 7 Desember 2026
-- **Judul:** - Memperkuat pemahaman keterkaitan antara Hukum Ohm dan perhitungan daya listrik dasar.
+- **Judul:** Mengetahui arus sekaligus daya listrik
 - **Video:** Elektronika Dari Nol - Part 10 #shorts  #elektronika
 
 ## Isi Dokumentasi
