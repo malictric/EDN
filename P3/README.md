@@ -36,4 +36,6 @@ Catatan materi dasar kelistrikan mengenai alasan arus listrik dapat mengalir mel
 
 ## Tujuan
 
-- Menjelaskan hubungan antara perbedaan potensial listrik (tegangan) dan terjadinya aliran arus listrik secara intuitif.- Memperkenalkan satuan Volt sebagai dasar sebelum mengupas definisi dan peran tegangan lebih mendalam.- Melanjutkan alur pembelajaran dasar elektronika yang runtut, jelas, dan mudah dipahami pemula.
+- Menjelaskan hubungan antara perbedaan potensial listrik (tegangan) dan terjadinya aliran arus listrik secara intuitif.
+- Memperkenalkan satuan Volt sebagai dasar sebelum mengupas definisi dan peran tegangan lebih mendalam.
+- Melanjutkan alur pembelajaran dasar elektronika yang runtut, jelas, dan mudah dipahami pemula.
