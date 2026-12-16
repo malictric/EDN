@@ -1,0 +1,18 @@
+buatkan video motion 2d kartun animasi pembelajaran elektronika (bisa tambahkan beberapa gambar yang sesuai dan mendukung isi video), jangan tampilkan karakter apapun yang berbicara didalam video, fokus untuk menyampaikan hal-hal menggunakan gambar atau icon yang mendukung informasi agar lebih seru dan mudah. buat dengan rasio 9:16, dan fokus warnanya lebih dominan perpaduan hitam dan merah. kombinasikan narasi + musik latar lembut + sound effect seperlunya dan secukupnya pada moment atau titik tertentu.
+Hindari memberikan efek suara pada setiap pergantian gambar atau setiap kalimat. Justru berikan sedikit ruang hening ketika ada informasi penting agar penonton bisa mencerna materi.
+Ingat prinsipnya:
+Sound effect bukan untuk membuat video semakin ramai, tetapi untuk membuat informasi semakin mudah dipahami dan diingat. 
+buat agar tidak mengganggu fokus ke materi dan hanya sebagai pendukung agar lebih bisa membantu.
+tentang
+
+Pernah bertanya, sumber tegangan apa yang paling sering digunakan?
+
+itulah Baterai. baterai adalah sumber energi listrik yang menyediakan tegangan untuk mendorong arus dalam rangkaian tertutup.
+
+Baterai memiliki dua kutub: positif dan negatif, yang menciptakan perbedaan potensial listrik.
+
+Contohnya, baterai AA memiliki tegangan 1,5 volt, sedangkan baterai kotak umumnya 9 volt.
+
+Namun, tahukah kamu? Arah arus konvensional mengalir dari positif ke negatif, sedangkan elektron bergerak sebaliknya!
+
+Inilah dasar cara kerja sumber tegangan!
