@@ -13,7 +13,7 @@ Catatan materi dasar elektronika yang memperkenalkan **Hukum Ohm** sebagai hubun
 ## Informasi Project
 
 - **Tanggal:** 4 Desember 2026
-- **Judul:** - Memberikan contoh perhitungan sederhana agar pemula terbiasa menghitung besaran listrik dari dua nilai yang diketahui.
+- **Judul:** Apa hubungan tegangan, arus dan resistansi ?
 - **Video:** Elektronika Dari Nol - Part 7 #shorts  #elektronika
 
 ## Isi Dokumentasi
